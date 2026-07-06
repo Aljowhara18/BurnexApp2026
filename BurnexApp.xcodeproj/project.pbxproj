@@ -6,27 +6,9 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXContainerItemProxy section */
-		EBF315932FF9ECB800280D0B /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = EBF315792FF9ECB700280D0B /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = EBF315802FF9ECB700280D0B;
-			remoteInfo = BurnexApp;
-		};
-		EBF3159D2FF9ECB800280D0B /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = EBF315792FF9ECB700280D0B /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = EBF315802FF9ECB700280D0B;
-			remoteInfo = BurnexApp;
-		};
-/* End PBXContainerItemProxy section */
-
 /* Begin PBXFileReference section */
 		EBF315812FF9ECB700280D0B /* BurnexApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BurnexApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		EBF315922FF9ECB800280D0B /* BurnexAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BurnexAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		EBF3159C2FF9ECB800280D0B /* BurnexAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BurnexAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		278F4BFF41C0F03B9BC7F5EF /* Burnexwatchapp Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Burnexwatchapp Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -37,6 +19,14 @@
 			);
 			target = EBF315802FF9ECB700280D0B /* BurnexApp */;
 		};
+		415428D0278BD0E07FCED809 /* Exceptions for "BurnexApp" folder in "Burnexwatchapp Watch App" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				auraIcon.icon,
+				Model/HealthManager.swift,
+			);
+			target = 7A6A24D416A47BB961347064 /* Burnexwatchapp Watch App */;
+		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -44,8 +34,14 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				EBF315A42FF9ECB800280D0B /* Exceptions for "BurnexApp" folder in "BurnexApp" target */,
+				415428D0278BD0E07FCED809 /* Exceptions for "BurnexApp" folder in "Burnexwatchapp Watch App" target */,
 			);
 			path = BurnexApp;
+			sourceTree = "<group>";
+		};
+		98C3E7EB8F2C29C8B094C9FB /* Burnexwatchapp Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Burnexwatchapp Watch App";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -58,14 +54,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		EBF3158F2FF9ECB800280D0B /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		EBF315992FF9ECB800280D0B /* Frameworks */ = {
+		96458AC55AB1B857692D47F3 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -79,6 +68,7 @@
 			isa = PBXGroup;
 			children = (
 				EBF315832FF9ECB700280D0B /* BurnexApp */,
+				98C3E7EB8F2C29C8B094C9FB /* Burnexwatchapp Watch App */,
 				EBF315822FF9ECB700280D0B /* Products */,
 			);
 			sourceTree = "<group>";
@@ -87,8 +77,7 @@
 			isa = PBXGroup;
 			children = (
 				EBF315812FF9ECB700280D0B /* BurnexApp.app */,
-				EBF315922FF9ECB800280D0B /* BurnexAppTests.xctest */,
-				EBF3159C2FF9ECB800280D0B /* BurnexAppUITests.xctest */,
+				278F4BFF41C0F03B9BC7F5EF /* Burnexwatchapp Watch App.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -118,45 +107,27 @@
 			productReference = EBF315812FF9ECB700280D0B /* BurnexApp.app */;
 			productType = "com.apple.product-type.application";
 		};
-		EBF315912FF9ECB800280D0B /* BurnexAppTests */ = {
+		7A6A24D416A47BB961347064 /* Burnexwatchapp Watch App */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = EBF315AA2FF9ECB800280D0B /* Build configuration list for PBXNativeTarget "BurnexAppTests" */;
+			buildConfigurationList = FDBD82D9DB10C8756A41B809 /* Build configuration list for PBXNativeTarget "Burnexwatchapp Watch App" */;
 			buildPhases = (
-				EBF3158E2FF9ECB800280D0B /* Sources */,
-				EBF3158F2FF9ECB800280D0B /* Frameworks */,
-				EBF315902FF9ECB800280D0B /* Resources */,
+				2277B20F64EC73846180E6A9 /* Sources */,
+				96458AC55AB1B857692D47F3 /* Frameworks */,
+				9793B46D37855B952DEB8470 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				EBF315942FF9ECB800280D0B /* PBXTargetDependency */,
 			);
-			name = BurnexAppTests;
+			fileSystemSynchronizedGroups = (
+				98C3E7EB8F2C29C8B094C9FB /* Burnexwatchapp Watch App */,
+			);
+			name = "Burnexwatchapp Watch App";
 			packageProductDependencies = (
 			);
-			productName = BurnexAppTests;
-			productReference = EBF315922FF9ECB800280D0B /* BurnexAppTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		EBF3159B2FF9ECB800280D0B /* BurnexAppUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = EBF315AD2FF9ECB800280D0B /* Build configuration list for PBXNativeTarget "BurnexAppUITests" */;
-			buildPhases = (
-				EBF315982FF9ECB800280D0B /* Sources */,
-				EBF315992FF9ECB800280D0B /* Frameworks */,
-				EBF3159A2FF9ECB800280D0B /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				EBF3159E2FF9ECB800280D0B /* PBXTargetDependency */,
-			);
-			name = BurnexAppUITests;
-			packageProductDependencies = (
-			);
-			productName = BurnexAppUITests;
-			productReference = EBF3159C2FF9ECB800280D0B /* BurnexAppUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
+			productName = "Burnexwatchapp Watch App";
+			productReference = 278F4BFF41C0F03B9BC7F5EF /* Burnexwatchapp Watch App.app */;
+			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
@@ -171,13 +142,8 @@
 					EBF315802FF9ECB700280D0B = {
 						CreatedOnToolsVersion = 26.0.1;
 					};
-					EBF315912FF9ECB800280D0B = {
+					7A6A24D416A47BB961347064 = {
 						CreatedOnToolsVersion = 26.0.1;
-						TestTargetID = EBF315802FF9ECB700280D0B;
-					};
-					EBF3159B2FF9ECB800280D0B = {
-						CreatedOnToolsVersion = 26.0.1;
-						TestTargetID = EBF315802FF9ECB700280D0B;
 					};
 				};
 			};
@@ -187,6 +153,7 @@
 			knownRegions = (
 				en,
 				Base,
+				ar,
 			);
 			mainGroup = EBF315782FF9ECB700280D0B;
 			minimizedProjectReferenceProxies = 1;
@@ -196,8 +163,7 @@
 			projectRoot = "";
 			targets = (
 				EBF315802FF9ECB700280D0B /* BurnexApp */,
-				EBF315912FF9ECB800280D0B /* BurnexAppTests */,
-				EBF3159B2FF9ECB800280D0B /* BurnexAppUITests */,
+				7A6A24D416A47BB961347064 /* Burnexwatchapp Watch App */,
 			);
 		};
 /* End PBXProject section */
@@ -210,14 +176,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		EBF315902FF9ECB800280D0B /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		EBF3159A2FF9ECB800280D0B /* Resources */ = {
+		9793B46D37855B952DEB8470 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -234,14 +193,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		EBF3158E2FF9ECB800280D0B /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		EBF315982FF9ECB800280D0B /* Sources */ = {
+		2277B20F64EC73846180E6A9 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -250,32 +202,22 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
-/* Begin PBXTargetDependency section */
-		EBF315942FF9ECB800280D0B /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = EBF315802FF9ECB700280D0B /* BurnexApp */;
-			targetProxy = EBF315932FF9ECB800280D0B /* PBXContainerItemProxy */;
-		};
-		EBF3159E2FF9ECB800280D0B /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = EBF315802FF9ECB700280D0B /* BurnexApp */;
-			targetProxy = EBF3159D2FF9ECB800280D0B /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
-
 /* Begin XCBuildConfiguration section */
 		EBF315A62FF9ECB800280D0B /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = auraIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = BurnexApp/BurnexApp.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 4C88H9734X;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = BurnexApp/Info.plist;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "حتاج الوصول لبيانات نبضات القلب وتحليل النوم لعرضها في التطبيق.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "نحتاج معلوماتك";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +230,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.aljowhara.BurnexApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -301,15 +244,18 @@
 		EBF315A72FF9ECB800280D0B /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = auraIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = BurnexApp/BurnexApp.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 4C88H9734X;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = BurnexApp/Info.plist;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "حتاج الوصول لبيانات نبضات القلب وتحليل النوم لعرضها في التطبيق.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "نحتاج معلوماتك";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -322,6 +268,7 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.aljowhara.BurnexApp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
@@ -453,87 +400,75 @@
 			};
 			name = Release;
 		};
-		EBF315AB2FF9ECB800280D0B /* Debug */ = {
+		8D98A4679A671498EFA22ECD /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = auraIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Burnexwatchapp Watch App/Burnexwatchapp Watch App.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 4C88H9734X;
+				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				INFOPLIST_KEY_CFBundleDisplayName = Burnexwatchapp;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "نحتاج معلومات النوم ودقات القلب";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "نحتاج معلوماتك";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.aljowhara.BurnexApp;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.aljowhara.BurnexAppTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aljowhara.Burnexwatchapp.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BurnexApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BurnexApp";
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
 			};
 			name = Debug;
 		};
-		EBF315AC2FF9ECB800280D0B /* Release */ = {
+		EC781AB5965FFA49A303D625 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = auraIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Burnexwatchapp Watch App/Burnexwatchapp Watch App.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 4C88H9734X;
+				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				INFOPLIST_KEY_CFBundleDisplayName = Burnexwatchapp;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "نحتاج معلومات النوم ودقات القلب";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "نحتاج معلوماتك";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.aljowhara.BurnexApp;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.aljowhara.BurnexAppTests;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aljowhara.Burnexwatchapp.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BurnexApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BurnexApp";
-			};
-			name = Release;
-		};
-		EBF315AE2FF9ECB800280D0B /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 4C88H9734X;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.aljowhara.BurnexAppUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = BurnexApp;
-			};
-			name = Debug;
-		};
-		EBF315AF2FF9ECB800280D0B /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 4C88H9734X;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.aljowhara.BurnexAppUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = BurnexApp;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
 			};
 			name = Release;
 		};
@@ -558,20 +493,11 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		EBF315AA2FF9ECB800280D0B /* Build configuration list for PBXNativeTarget "BurnexAppTests" */ = {
+		FDBD82D9DB10C8756A41B809 /* Build configuration list for PBXNativeTarget "Burnexwatchapp Watch App" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				EBF315AB2FF9ECB800280D0B /* Debug */,
-				EBF315AC2FF9ECB800280D0B /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		EBF315AD2FF9ECB800280D0B /* Build configuration list for PBXNativeTarget "BurnexAppUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				EBF315AE2FF9ECB800280D0B /* Debug */,
-				EBF315AF2FF9ECB800280D0B /* Release */,
+				8D98A4679A671498EFA22ECD /* Debug */,
+				EC781AB5965FFA49A303D625 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

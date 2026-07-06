@@ -2,31 +2,27 @@
 //  BurnexAppApp.swift
 //  BurnexApp
 //
-//  Created by Jojo on 05/07/2026.
-//
-
+//  Created by Jojo on 07/02/2026.
 import SwiftUI
-import SwiftData
 
 @main
-struct BurnexAppApp: App {
-    var sharedModelContainer: ModelContainer = {
-        let schema = Schema([
-            Item.self,
-        ])
-        let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
-
-        do {
-            return try ModelContainer(for: schema, configurations: [modelConfiguration])
-        } catch {
-            fatalError("Could not create ModelContainer: \(error)")
-        }
-    }()
+struct AeraApp: App {
+    
+    @AppStorage("hasSeenOnboarding") var hasSeenOnboarding: Bool = false
+    @StateObject private var viewModel = TestViewModel()
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            Group {
+                if hasSeenOnboarding {
+                    MainTabView()
+                        .environmentObject(viewModel)
+                } else {
+                    OnboardingView()
+                        .environmentObject(viewModel)
+                }
+            }
+            .preferredColorScheme(.dark) 
         }
-        .modelContainer(sharedModelContainer)
     }
 }
